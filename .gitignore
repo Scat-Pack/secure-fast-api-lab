@@ -1,4 +1,4 @@
 .env
 *.db
 __pycache__/
-*.pyc 
+*.pyc .env/nvenv/n__pycache__/
